@@ -1,0 +1,6 @@
+# 兼容旧版前端/旧 Service Worker 缓存里的 .dat 路径（v95 起改为 *.dat.json 以启用 CDN 压缩）
+/players.dat      /players.dat.json      302
+/bios.dat         /bios.dat.json         302
+/quiz.dat         /quiz.dat.json         302
+/tournaments.dat  /tournaments.dat.json  302
+/matches.dat      /matches.dat.json      302

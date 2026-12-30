@@ -1,0 +1,5 @@
+# 赛事中心与 Service Worker 始终向 CDN/浏览器重新校验，避免新版本被旧缓存拦住
+/events/*
+  Cache-Control: public, max-age=0, must-revalidate
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate

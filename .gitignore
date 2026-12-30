@@ -1,0 +1,69 @@
+# ===== 敏感文件（绝不入库）=====
+autofill.local.json
+*.env
+*.key
+
+# ===== 自动填充脚本输出 =====
+autofill-output/
+raw-llm.json
+players.import.json
+players.new-only.json
+review-report.md
+
+# ===== 部署产物（CI 自动生成，不入库）=====
+dist/
+*.zip
+
+# ===== 爬虫样本（站点 HTML 不入库）=====
+crawl-samples/
+
+# ===== 临时/校验脚本 =====
+_check.*
+/_*.mjs
+/_*.js
+setup-github.ps1
+diag-github.ps1
+fix-push.ps1
+git-save-token.ps1
+
+# ===== 系统/编辑器 =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== 工具本地状态（wrangler 缓存，不入库）=====
+.wrangler/
+
+# ===== 已弃用的原始名单副本 =====
+新建文件夹/
+new-players.txt
+players (1).json
+players-*.json
+
+backup/
+roster-names.txt
+
+# ===== 答案库与后台（部署站不公开，仅本地保留）=====
+players.json
+players.new.json
+admin.html
+backfill-report.md
+quiz-report.json
+crawler/data/
+
+# ===== 独立小工具（水印遮挡器，与站点无关，不入库）=====
+watermark_blocker.py
+水印遮挡器.exe
+水印遮挡器.lnk
+exe-build/
+exe-dist/
+__pycache__/
+*.pyc
+
+# ===== 迁移打包产物（含答案库 players.json 副本，绝不入库）=====
+迁移到dsh/
+
+# ===== DeepSeek Harness 项目级配置：仅保留 skills，其余本地状态不入库 =====
+.dsh/*
+!.dsh/skills/
